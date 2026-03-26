@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --srm-deep: #003366;
+  --srm-cyan: #00f2ff;
+}
+
+body {
+  @apply min-h-screen antialiased text-slate-100;
+  background: radial-gradient(
+      ellipse 120% 80% at 50% -20%,
+      rgba(0, 242, 255, 0.12),
+      transparent 50%
+    ),
+    linear-gradient(165deg, #001a33 0%, #003366 45%, #001f3d 100%);
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply rounded-2xl border border-white/15 bg-white/[0.07] shadow-glass backdrop-blur-xl;
+  }
+}

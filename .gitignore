@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+*.log
+.env*.local
+_extract_docx
+_extracted_text.txt
+data_questions.zip
